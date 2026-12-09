@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="38 12 560 304" role="img" aria-label="Monetra">
+  <defs>
+    <linearGradient id="m-bright" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#43a047"/><stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+    <linearGradient id="m-dark" x1="0.15" y1="0" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#0f3d14"/><stop offset=".5" stop-color="#1b5e20"/><stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+    <linearGradient id="m-light" x1="0.35" y1="0" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#a5d6a7"/><stop offset=".6" stop-color="#66bb6a"/><stop offset="1" stop-color="#388e3c"/>
+    </linearGradient>
+    <linearGradient id="m-fold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#81c784"/><stop offset="1" stop-color="#66bb6a"/>
+    </linearGradient>
+    <linearGradient id="m-coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe8c2"/><stop offset="1" stop-color="#ecc78a"/>
+    </linearGradient>
+    <linearGradient id="m-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dba882"/><stop offset="1" stop-color="#97593f"/>
+    </linearGradient>
+  </defs>
+  <!-- left ribbon: bright arch + descender -->
+  <path fill="url(#m-bright)" d="M56 270 L148 128 C162 94 228 90 250 124 L338 262 C346 276 340 290 326 296 L292 300 L262 292 L205 200 L143 295 C132 308 120 311 105 311 L82 311 C55 311 42 290 56 270 Z"/>
+  <!-- left ribbon: dark leg (fold) -->
+  <path fill="url(#m-dark)" d="M56 270 L148 128 C172 124 194 158 205 200 L143 295 C132 308 120 311 105 311 L82 311 C55 311 42 290 56 270 Z"/>
+  <!-- right ribbon -->
+  <path fill="url(#m-light)" fill-opacity=".92" d="M252 280 L348 128 C364 94 426 92 442 126 L524 262 C540 290 528 311 500 311 L462 311 C450 311 442 306 436 298 L385 205 L346 285 C340 300 330 308 312 309 C290 310 270 300 258 292 C252 288 250 284 252 280 Z"/>
+  <!-- right ribbon: fold on its left leg -->
+  <path fill="url(#m-fold)" fill-opacity=".55" d="M252 280 L348 128 C370 116 381 150 385 205 L346 285 C340 300 330 308 312 309 C290 310 270 300 258 292 C252 288 250 284 252 280 Z"/>
+  <!-- coin -->
+  <g transform="rotate(-30 487 96)">
+    <ellipse cx="482" cy="104" rx="46" ry="56" fill="url(#m-rim)"/>
+    <ellipse cx="488" cy="96" rx="45" ry="55" fill="url(#m-coin)"/>
+    <ellipse cx="488" cy="96" rx="37" ry="47" fill="none" stroke="#d9aa72" stroke-width="2"/>
+    <text x="488" y="112" text-anchor="middle" font-family="Lexend,Poppins,Arial,sans-serif" font-weight="700" font-size="48" fill="#dba35f">$</text>
+  </g>
+  <path d="M548 22 L536 46 M552 68 L588 54" stroke="#afddb1" stroke-width="9" stroke-linecap="round" fill="none"/>
+</svg>
