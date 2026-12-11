@@ -1,50 +1,198 @@
-# Monetra — Frontend Edition (Track · Plan · Grow)
+# 💰 Monetra — Personal Finance Tracker
+### Track · Plan · Grow
 
-Monetra (Dollar green theme: #2E7D32 / #1B5E20 / #E8F5E9) is a responsive, frontend-only personal finance tracker built with HTML, CSS, Bootstrap 5, Vanilla JavaScript and Chart.js.
+Monetra is a full-stack personal finance management web application designed to help users track income and expenses, manage budgets, monitor financial activities, and make smarter financial decisions.
 
-## Run locally
+It provides an interactive dashboard, transaction management, financial reports, budgeting tools, and useful financial calculators through a responsive and user-friendly interface.
 
-1. Extract the ZIP file.
-2. Open the `tracking-money` folder.
-3. Start a simple local server in that folder, for example:
+## 🚀 Live Demo
 
-   ```bash
-   python -m http.server 8000
-   ```
+**Live Application:** [Monetra](https://monetra-app-production.up.railway.app/)
 
-4. Visit `http://localhost:8000` in your browser.
+**GitHub Repository:** [Monetra](https://github.com/asmaaasmaaa244-ops/Monetra)
 
-The interface loads Bootstrap, Bootstrap Icons, fonts and Chart.js from public CDNs, so an internet connection is needed for those visual dependencies. The core transaction and budgeting logic runs in the browser.
+---
 
-## Brand & auth screens
+## ✨ Features
 
-- `assets/logo-mark.svg` — the Monetra logo mark (M ribbon + coin). Used in the sidebar, auth header, mobile header and as the favicon. The wordmark and tagline are live text (Lexend).
-- `assets/hero.svg` — phone / wallet / coins illustration on the auth pages.
-- `index.html` — Sign In. `register.html` — Create Account (matches the provided design). Both support English/Arabic (RTL), light/dark mode and are responsive. Styles live in `css/auth.css`.
-- Register validates name, email, password (min 8 chars), matching confirmation and the terms checkbox. Passwords are stored as a salted SHA-256 hash (old plain-text demo accounts are upgraded on next sign-in). This is still a local demo, not real authentication.
-- Google / Apple / Microsoft buttons are visual only (they show a "not connected" notice). The Terms / Privacy links open placeholder text — replace it before launch.
+### 📊 Dashboard
+- Financial overview and summary cards.
+- Income and expense tracking.
+- Spending visualization.
+- Budget alerts.
+- Saving goals and progress tracking.
+- Recent transactions.
 
-## Included pages and features
+### 💳 Transactions Management
+- Add, edit, and delete transactions.
+- Income and expense categorization.
+- Search and filter transactions.
+- Wallet management.
+- Recurring transactions.
 
-- **Dashboard:** summary cards with month-over-month change, money-flow bars, spending donut, budget alerts, suggested financial split, profile tips, recent transactions and saving-goal progress.
-- **Transactions:** create, edit and delete income/expense entries; automatic category detection; wallet selection; search and date/category/type filters.
-- **Recurring transactions:** create weekly/monthly expense rules and manually add entries that are due.
-- **Budgets & goals:** category-level monthly limits, 80%/100% budget alerts, saving goals, edits and contributions.
-- **Reports:** spending-by-category and income-vs-expense charts, CSV export and print-to-PDF.
-- **My Tools:** student allowance and bill splitting, household Gam3eya calculator, freelancer reserve calculator, business profit calculator, and manual currency conversion helper.
-- **Account:** profile selection, light/dark mode, English/Arabic switch, wallets, demo bank connection, demo subscription and logout.
+### 🎯 Budgets & Goals
+- Monthly spending limits.
+- Category-based budgets.
+- Budget alerts.
+- Saving goals management.
+- Track saving contributions.
 
-## Preferences and data
+### 📈 Financial Reports
+- Spending analysis by category.
+- Income vs. expense comparisons.
+- Interactive charts.
+- CSV export.
+- Print-to-PDF functionality.
 
-- Light/Dark theme and English/Arabic language are independently switchable and saved in `localStorage`.
-- Arabic mode uses RTL layout.
-- Transaction data is stored under the existing `tm` localStorage key to preserve compatible data from the previous project version.
-- Theme and language preferences are stored under `tm_preferences`.
+### 🛠️ Financial Tools
+- Student allowance calculator.
+- Bill splitting calculator.
+- Gam3eya calculator.
+- Freelancer reserve calculator.
+- Business profit calculator.
+- Currency conversion helper.
 
-## Important frontend-only limitations
+### 🌐 User Experience
+- Responsive interface.
+- English and Arabic language support.
+- RTL layout support.
+- Light and dark themes.
+- User authentication.
 
-- There is no backend, database server, or API integration.
-- Data is stored only in the current browser/device. Clearing browser storage removes it.
-- Sign in / register is a local demonstration only; it is **not secure authentication** and must not be used for real accounts or passwords.
-- Bank connection, subscription upgrade/payment, and exchange-rate values are demonstrations/manual inputs only. No real bank, payment gateway, or live currency service is contacted.
-- PDF export uses the browser's print dialog; choose **Save as PDF**.
+---
+
+## 🧰 Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap 5
+- Vanilla JavaScript
+- Chart.js
+- Bootstrap Icons
+
+### Backend
+- Python
+- FastAPI
+- Uvicorn
+- SQLAlchemy
+- Pydantic
+- PyJWT
+
+### Database
+- SQLite
+- PostgreSQL
+- Psycopg
+
+### Testing & Deployment
+- Pytest
+- HTTPX
+- Docker
+- Railway
+- Git & GitHub
+
+---
+
+## 📁 Project Structure
+
+```text
+Monetra/
+│
+├── frontend/
+│   ├── index.html
+│   ├── register.html
+│   ├── dashboard.html
+│   ├── transactions.html
+│   ├── budgets.html
+│   ├── reports.html
+│   ├── account.html
+│   ├── tools.html
+│   ├── app.js
+│   ├── style.css
+│   ├── auth.css
+│   └── assets/
+│
+├── backend/
+│   ├── app/
+│   │   ├── routers/
+│   │   ├── services/
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── main.py
+│   │   ├── models.py
+│   │   ├── schemas.py
+│   │   └── security.py
+│   │
+│   ├── tests/
+│   ├── requirements.txt
+│   └── monetra.db
+│
+├── Dockerfile
+├── .dockerignore
+├── .gitignore
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/asmaaasmaaa244-ops/Monetra.git
+cd Monetra
+```
+
+### 2. Backend Setup
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate it on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the Backend
+
+Start the FastAPI server:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+The API will be available at:
+
+`http://127.0.0.1:8000`
+
+### 4. API Documentation
+
+FastAPI automatically provides interactive API documentation:
+
+- Swagger UI: `http://127.0.0.1:8000/docs`
+- ReDoc: `http://127.0.0.1:8000/redoc`
+
+### 5. Frontend Setup
+
+Open the `frontend` directory and run the application using a local development server.
+
+---
+
+## 🧪
