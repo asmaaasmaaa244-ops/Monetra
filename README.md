@@ -14,9 +14,9 @@ It provides an interactive dashboard, transaction management, financial reports,
 ---
 ## 🎥 How to Use Monetra
 
-Watch our application walkthrough to explore Monetra's features and learn how to use the platform.
+Watch the full application walkthrough:
 
-[▶️ Watch Monetra Demo Video](./How%20To%20Use%20MONETRA.mp4)
+https://github.com/user-attachments/assets/dec17677-cb59-49ba-b69b-efe6a3e4ba5d
 
 ---
 ## ✨ Features
