@@ -12,7 +12,13 @@ It provides an interactive dashboard, transaction management, financial reports,
 **GitHub Repository:** [Monetra](https://github.com/asmaaasmaaa244-ops/Monetra)
 
 ---
+## 🎥 How to Use Monetra
 
+Watch our application walkthrough to explore Monetra's features and learn how to use the platform.
+
+[▶️ Watch Monetra Demo Video](./How%20To%20Use%20MONETRA.mp4)
+
+---
 ## ✨ Features
 
 ### 📊 Dashboard
